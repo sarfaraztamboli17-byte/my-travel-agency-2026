@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar booking-navbar">
+    <div class="logo">Travel<span>World</span></div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="Destinations.html">Destinations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="booking.html" class="book-btn">Book Now</a>
+</nav>
+
+<!-- Booking Form -->
+<section class="booking-section">
+
+    <div class="booking-form">
+
+        <h1>Book Your Trip</h1>
+        <p>Plan your dream vacation with us!</p>
+
+        <form action="#" method="post">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number" required>
+
+            <label>Select Destination</label>
+            <select required>
+                <option value="">Choose Destination</option>
+                <option>India</option>
+                <option>Dubai</option>
+                <option>Switzerland</option>
+                <option>Maldives</option>
+            </select>
+
+            <label>Travel Date</label>
+            <input type="date" required>
+
+            <label>Number of Persons</label>
+            <input type="number" min="1" placeholder="Enter persons" required>
+
+            <label>Message</label>
+            <textarea placeholder="Enter your message"></textarea>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>
