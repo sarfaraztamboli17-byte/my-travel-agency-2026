@@ -83,3 +83,48 @@ if (contactForm) {
 }
 
 
+// 5. Destination Explore Buttons
+const exploreButtons = document.querySelectorAll(
+    '.destination-card button'
+);
+
+exploreButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        const card = button.closest(".destination-card");
+
+        const destinationName = card.querySelector("h2");
+
+        if (destinationName) {
+            const destination = encodeURIComponent(
+                destinationName.textContent.trim()
+            );
+
+            window.location.href =
+                "booking.html?destination=" + destination;
+        }
+    });
+});
+
+
+// 6. Show selected destination on Booking Page
+const params = new URLSearchParams(window.location.search);
+const selectedDestination = params.get("destination");
+
+if (selectedDestination) {
+    const destinationSelect = document.querySelector(
+        '.booking-form select'
+    );
+
+    if (destinationSelect) {
+        const options = Array.from(destinationSelect.options);
+
+        const matchingOption = options.find(function(option) {
+            return option.text.trim().toLowerCase() ===
+                selectedDestination.trim().toLowerCase();
+        });
+
+        if (matchingOption) {
+            destinationSelect.value = matchingOption.value;
+        }
+    }
+}
