@@ -55,3 +55,31 @@ if (bookingForm) {
 }
 
 
+// 4. Contact Form
+const contactForm = document.querySelector(
+    '.contact-form form'
+);
+
+if (contactForm) {
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = contactForm.querySelector(
+            'input[type="text"]'
+        ).value.trim();
+
+        if (!name) {
+            alert("Please enter your name!");
+            return;
+        }
+
+        alert(
+            "Thank you " + name +
+            "! Your message has been received."
+        );
+
+        contactForm.reset();
+    });
+}
+
+
